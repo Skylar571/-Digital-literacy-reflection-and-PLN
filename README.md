@@ -25,5 +25,6 @@ My Personal Learning Network Diagram is as follows:
 | - Hamuda (Full time) | 
 | - Farhiyo (Operations Director) |
 | - Lizzy (Full time) | 
+|     |      |
 | UMN Professors | 
 | - Professor Breuch (TWC Capstone) |
